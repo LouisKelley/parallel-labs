@@ -1,0 +1,25 @@
+﻿N,threads,time_s,ops,GFLOPS
+N=200 threads=1 time=0.0030 s ops=1.600e+07 GFLOPS=5.33
+N=200 threads=2 time=0.0020 s ops=1.600e+07 GFLOPS=8.00
+N=200 threads=4 time=0.0010 s ops=1.600e+07 GFLOPS=16.00
+N=200 threads=8 time=0.0010 s ops=1.600e+07 GFLOPS=16.00
+N=400 threads=1 time=0.0190 s ops=1.280e+08 GFLOPS=6.74
+N=400 threads=2 time=0.0100 s ops=1.280e+08 GFLOPS=12.80
+N=400 threads=4 time=0.0060 s ops=1.280e+08 GFLOPS=21.33
+N=400 threads=8 time=0.0040 s ops=1.280e+08 GFLOPS=32.00
+N=800 threads=1 time=0.1430 s ops=1.024e+09 GFLOPS=7.16
+N=800 threads=2 time=0.0800 s ops=1.024e+09 GFLOPS=12.80
+N=800 threads=4 time=0.0400 s ops=1.024e+09 GFLOPS=25.60
+N=800 threads=8 time=0.0280 s ops=1.024e+09 GFLOPS=36.57
+N=1200 threads=1 time=0.5240 s ops=3.456e+09 GFLOPS=6.60
+N=1200 threads=2 time=0.2620 s ops=3.456e+09 GFLOPS=13.19
+N=1200 threads=4 time=0.1410 s ops=3.456e+09 GFLOPS=24.51
+N=1200 threads=8 time=0.0850 s ops=3.456e+09 GFLOPS=40.66
+N=1600 threads=1 time=1.8260 s ops=8.192e+09 GFLOPS=4.49
+N=1600 threads=2 time=0.9690 s ops=8.192e+09 GFLOPS=8.45
+N=1600 threads=4 time=0.5630 s ops=8.192e+09 GFLOPS=14.55
+N=1600 threads=8 time=0.3470 s ops=8.192e+09 GFLOPS=23.61
+N=2000 threads=1 time=4.0710 s ops=1.600e+10 GFLOPS=3.93
+N=2000 threads=2 time=2.3360 s ops=1.600e+10 GFLOPS=6.85
+N=2000 threads=4 time=1.2590 s ops=1.600e+10 GFLOPS=12.71
+N=2000 threads=8 time=0.8580 s ops=1.600e+10 GFLOPS=18.65
