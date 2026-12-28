@@ -1,0 +1,7 @@
+﻿ N,time_s,ops,GFLOPS
+N=200 time=0.0023 s ops=1.600e+07 GFLOPS=7.07
+N=400 time=0.0193 s ops=1.280e+08 GFLOPS=6.62
+N=800 time=0.1458 s ops=1.024e+09 GFLOPS=7.02
+N=1200 time=1.0317 s ops=3.456e+09 GFLOPS=3.35
+N=1600 time=3.1145 s ops=8.192e+09 GFLOPS=2.63
+N=2000 time=6.6468 s ops=1.600e+10 GFLOPS=2.41
